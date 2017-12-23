@@ -1,4 +1,4 @@
-## Theming
+## Theme
 
 Since version 0.3.0 you'll be able to set some colors and the `bold` attribute in slack-term. To set this you'll need to update your `slack-term.json` file. Below are the default settings which you can override. You can combine colors and attributes by separating them with a `,` (comma).
 
