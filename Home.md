@@ -33,6 +33,7 @@ For the `view` section you'll be able to choose the following colors:
 |---------|
 | default |
 | black   |
+| red     |
 | green   |
 | yellow  |
 | blue    |
