@@ -115,6 +115,10 @@ Below is an example file, you can leave out the OPTIONAL parts, you are only req
             "time": "",
             "name": "",
             "text": "",
+            
+            // This uses golang time formatting:
+            // - https://yourbasic.org/golang/format-parse-string-time-date-example/
+            // - https://golang.org/pkg/time/#Time.Format
             "time_format": "15:04"
         }
     }
