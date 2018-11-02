@@ -195,3 +195,15 @@ For the `view` section you're be able to choose the following colors:
 
 For both the `channel` and `message` section you'll be able to set the fore- and background. Prepend the
 color with either `fg-` or `bg-` to get the desired result. E.g. `fg-red` or `fg-magenta,bg-cyan,fg-bold`.
+
+## Emoji's
+
+You can enable emoji's in the `.slack-term` file by adding the following key / value:
+
+```javascript
+{
+    "emoji": true
+}
+```
+
+When supported by your terminal you'll be able to see emoji's. To use emoji's in your messages, use their emoji text value, e.g.: `:thumbsup:`.
