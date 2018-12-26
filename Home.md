@@ -10,11 +10,11 @@ In addition to running slack-term from the command line by using `slack-term`, y
 
 `-config [path-to-config-file]`
 
-Allows you the specify a different location of the `.slack-term` file. Additionally, you'll able to to use run several slack-term instances with different configurations/tokens.
+Allows you the specify a different location of the `.slack-term` file. This enables you to run several slack-term instances with different configurations/tokens.
 
 `-token [slack-token]`
 
-Allows you to specify the slack-token that needs to be used, from the command line.
+Allows you to specify the slack-token that needs to be used, from the command line. There is also an option to set the slack-token for a single slack-term instance by setting the `SLACK_TOKEN` environment variable.
 
 ## Running slack-term without legacy tokens
 
