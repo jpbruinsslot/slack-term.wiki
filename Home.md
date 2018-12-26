@@ -172,9 +172,8 @@ Since version 0.3.0 you'll be able to set some colors and the `bold` attribute i
             "fg": "white",
             "bg": "default",
             "border_fg": "white",
-            "label_fg": "green,bold",
-            "par_fg": "white",
-            "par_label_fg": "white"
+            "border_bg": "",
+            "label_fg": "green,bold"
         },
         "channel": {
             "prefix": "",
@@ -204,8 +203,7 @@ For the `view` section you're be able to choose the following colors:
 | cyan    |
 | white   |
 
-For both the `channel` and `message` section you'll be able to set the fore- and background. Prepend the
-color with either `fg-` or `bg-` to get the desired result. E.g. `fg-red` or `fg-magenta,bg-cyan,fg-bold`.
+**NOTE**: For both the `channel` and `message` section you'll be able to set the fore- and background. **But this is different from the view section.** Prepend the color with either `fg-` or `bg-` to get the desired result. E.g. `fg-red` or `fg-magenta,bg-cyan,fg-bold`.
 
 ## Emoji's
 
