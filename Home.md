@@ -126,13 +126,13 @@ Below is an example file, you can leave out the OPTIONAL parts, you are only req
             // This uses golang time formatting:
             // - https://yourbasic.org/golang/format-parse-string-time-date-example/
             // - https://golang.org/pkg/time/#Time.Format
-            "time_format": "15:04"
+            "time_format": "15:04",
             
             // You can use 'colorize' to give every name an individual color
             "name": "",
 
             "time": "",
-            "text": "",
+            "text": ""
         }
     }
 }
