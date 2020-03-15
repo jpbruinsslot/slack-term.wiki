@@ -2,7 +2,7 @@
 
 | version |
 |---------|
-| v0.4.1  |
+| v0.5.0  |
 
 ## Running slack-term
 
@@ -10,7 +10,7 @@ In addition to running slack-term from the command line by using `slack-term`, y
 
 `-config [path-to-config-file]`
 
-Allows you the specify a different location of the `.slack-term` file. This enables you to run several slack-term instances with different configurations/tokens.
+Allows you the specify a different location of the slack term config file. This enables you to run several slack-term instances with different configurations/tokens.
 
 `-token [slack-token]`
 
@@ -46,7 +46,11 @@ $ cat *.core |  grep -ao 'xoxs-[-0-9a-f]*' | sort | uniq -c | sort
 $ rm *.core
 ```
 
-## `.slack-term` config file
+## Threads
+
+When threads are present in the channel the thread will be shown in the main chat window together with other messages, also the threads will be shown on the right side in a sidebar. When scrolling through the threads in the sidebar it will refresh the main chat window with only the messages in that specific thread. The threads use a hash for their identification, and you'll be able to move through the channels with the `thread-up` and `thread-down` key command. This is by defaul `J`, `K` (note shift+J and shift+K).  Additionally, you're able to reply to a thread using the hash of the thread and using the following slash command: `/reply [hash] hello, world`.
+
+## slack term config file
 
 Below is an example file, you can leave out the OPTIONAL parts, you are only required to specify a `slack_token`. Remember that your file should be a valid json file so don't forget to remove the comments.
 
@@ -74,6 +78,8 @@ Below is an example file, you can leave out the OPTIONAL parts, you are only req
             "j": "channel-down",
             "g": "channel-top",
             "G": "channel-bottom",
+	    "K": "thread-up",
+	    "J": "thread-down",
             "<previous>": "chat-up",
             "C-b": "chat-up",
             "C-u": "chat-up",
@@ -82,6 +88,7 @@ Below is an example file, you can leave out the OPTIONAL parts, you are only req
             "C-d": "chat-down",
             "n": "channel-search-next",
             "N": "channel-search-previous",
+            "'": "channel-jump",
             "q": "quit",
             "<f1>": "help"
         },
