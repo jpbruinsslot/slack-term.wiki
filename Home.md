@@ -48,7 +48,7 @@ $ rm *.core
 
 ## Threads
 
-When threads are present in the channel the thread will be shown in the main chat window together with other messages, also the threads will be shown on the right side in a sidebar. When scrolling through the threads in the sidebar it will refresh the main chat window with only the messages in that specific thread. The threads use a hash for their identification, and you'll be able to move through the channels with the `thread-up` and `thread-down` key command. This is by defaul `J`, `K` (note shift+J and shift+K).  Additionally, you're able to reply to a thread using the hash of the thread and using the following slash command: `/reply [hash] hello, world`.
+When threads are present in the channel the thread will be shown in the main chat window together with other messages, also the threads will be shown on the right side in a sidebar. When scrolling through the threads in the sidebar it will refresh the main chat window with only the messages in that specific thread. The threads use a hash for their identification, and you'll be able to move through the channels with the `thread-up` and `thread-down` key command. This is by defaul `J`, `K` (note shift+j and shift+k).  Additionally, you're able to reply to a thread using the hash of the thread and using the following slash command: `/reply [hash] hello, world`.
 
 ## slack term config file
 
