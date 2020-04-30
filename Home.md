@@ -46,15 +46,11 @@ $ curl -s "https://slack.com/api/oauth.access?client_id=91899392594.382712253827
 
 ---
 
-Alternatively you can do the following (source: [@terabyte](https://github.com/erroneousboat/slack-term/issues/136#issuecomment-430053796)):
+Alternatively you can do the following (source: [@terabyte](https://github.com/erroneousboat/slack-term/issues/136#issuecomment-430053796) [@johnseekins](https://github.com/erroneousboat/slack-term/issues/136#issuecomment-613528429)):
 
 ```
-$ sudo apt-get install gdb
-<...>
-$ for i in $(ps auxwwwfg | grep firefox | grep -v grep | cut -c9-15); do gcore -o $i.core $i; done
-$ cat *.core |  grep -ao 'xoxs-[-0-9a-f]*' | sort | uniq -c | sort
-<output...>
-$ rm *.core
+$ for i in $(ps auxwwwfg | grep firefox | grep -v grep | awk '{print $2}'); do gcore -o $i.core $i; done
+$ grep -ao 'xox.-[-0-9a-f]*' *.core.* | sort | uniq -c | sort
 ```
 
 ## Threads
