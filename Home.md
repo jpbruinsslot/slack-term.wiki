@@ -20,20 +20,13 @@ Allows you to specify the slack-token that needs to be used, from the command li
 
 Also see: https://github.com/erroneousboat/slack-term/issues/136
 
-1. Go to the following page: https://slack.com/oauth/authorize?client_id=91899392594.382712253827&scope=client
+1. Go to the following page: <https://slack.com/oauth/authorize?client_id=91899392594.382712253827&scope=client>
 
 2. Select the workspace to which you want slack-term to provide access to.
 
-3. Click "Authorize", this will redirect you, this redirect will fail, which is expected.
+3. Click "Authorize", this will redirect you to a page that contains further instructions.
 
-4. Copy the code portion of the URL. http://not.a.host?code=[code-will-be-here]&state=
-
-5. In your terminal issue the following command, inserting the code at the right location:
-
-```bash
-$ curl -s "https://slack.com/api/oauth.access?client_id=91899392594.382712253827&client_secret=c7986be41b6ddb478041d1848dad5f6e&code=[code-goes-here]"
-```
-6. From the response, copy the `access_token` and place it in your `.slack-term`
+It is possible that you'll get a message that you're not authorized to install slack-term, there are restrictions on installing apps for a workspace and you need to ask an admin permission for that. You can do that here: <https://my.slack.com/apps/AB8LY7FQB-slack-term> and click "Request to Install".
 
 Alternatively you can do the following (source: [@terabyte](https://github.com/erroneousboat/slack-term/issues/136#issuecomment-430053796)):
 
