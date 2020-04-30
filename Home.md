@@ -28,6 +28,24 @@ Also see: https://github.com/erroneousboat/slack-term/issues/136
 
 It is possible that you'll get a message that you're not authorized to install slack-term, there are restrictions on installing apps for a workspace and you need to ask an admin permission for that. You can do that here: <https://my.slack.com/apps/AB8LY7FQB-slack-term> and click "Request to Install".
 
+---
+
+If you don't want your oauth token be sent to github pages, do the following:
+
+1. Go to the following page: <<https://slack.com/oauth/authorize?client_id=91899392594.382712253827&scope=client&redirect_uri=http%3A%2F%2Fnot.a.host>
+
+2. Click "Authorize", this will redirect you, this redirect will fail, which is expected.
+
+3. Copy the code portion of the URL. http://not.a.host?code=[code-will-be-here]&state=
+
+4. In your terminal issue the following command, inserting the code at the right location:
+
+```
+$ curl -s "https://slack.com/api/oauth.access?client_id=91899392594.382712253827&client_secret=c7986be41b6ddb478041d1848dad5f6e&code=[code-goes-here]"
+```
+
+---
+
 Alternatively you can do the following (source: [@terabyte](https://github.com/erroneousboat/slack-term/issues/136#issuecomment-430053796)):
 
 ```
