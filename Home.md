@@ -51,7 +51,7 @@ $ curl -s "https://slack.com/api/oauth.access?client_id=91899392594.382712253827
 source: [@terabyte](https://github.com/erroneousboat/slack-term/issues/136#issuecomment-430053796) [@johnseekins](https://github.com/erroneousboat/slack-term/issues/136#issuecomment-613528429):
 
 ```
-# Needs gdb
+# NOTE: needs gdb
 $ for i in $(ps auxwwwfg | grep firefox | grep -v grep | awk '{print $2}'); do gcore -o $i.core $i; done
 $ grep -ao 'xox.-[-0-9a-f]*' *.core.* | sort | uniq -c | sort
 ```
