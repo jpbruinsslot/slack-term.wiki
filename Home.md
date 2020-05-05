@@ -20,6 +20,8 @@ Allows you to specify the slack-token that needs to be used, from the command li
 
 Also see: https://github.com/erroneousboat/slack-term/issues/136
 
+### Method 1
+
 1. Go to the following page: <https://slack.com/oauth/authorize?client_id=91899392594.382712253827&scope=client>
 
 2. Select the workspace to which you want slack-term to provide access to.
@@ -28,7 +30,7 @@ Also see: https://github.com/erroneousboat/slack-term/issues/136
 
 It is possible that you'll get a message that you're not authorized to install slack-term, there are restrictions on installing apps for a workspace and you need to ask an admin permission for that. You can do that here: <https://my.slack.com/apps/AB8LY7FQB-slack-term> and click "Request to Install".
 
----
+### Method 2
 
 If you don't want your oauth token be sent to github pages, do the following:
 
@@ -44,16 +46,17 @@ If you don't want your oauth token be sent to github pages, do the following:
 $ curl -s "https://slack.com/api/oauth.access?client_id=91899392594.382712253827&client_secret=c7986be41b6ddb478041d1848dad5f6e&code=[code-goes-here]"
 ```
 
----
+### Method 3
 
-Alternatively you can do the following (source: [@terabyte](https://github.com/erroneousboat/slack-term/issues/136#issuecomment-430053796) [@johnseekins](https://github.com/erroneousboat/slack-term/issues/136#issuecomment-613528429)):
+source: [@terabyte](https://github.com/erroneousboat/slack-term/issues/136#issuecomment-430053796) [@johnseekins](https://github.com/erroneousboat/slack-term/issues/136#issuecomment-613528429)):
 
 ```
 $ for i in $(ps auxwwwfg | grep firefox | grep -v grep | awk '{print $2}'); do gcore -o $i.core $i; done
 $ grep -ao 'xox.-[-0-9a-f]*' *.core.* | sort | uniq -c | sort
 ```
+Replace `xoxc` with `xoxs`.
 
----
+### Method 4
 
 Source: [emacs-slack](https://github.com/yuya373/emacs-slack#how-to-get-token)
 
