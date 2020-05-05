@@ -48,7 +48,7 @@ $ curl -s "https://slack.com/api/oauth.access?client_id=91899392594.382712253827
 
 ### Method 3
 
-source: [@terabyte](https://github.com/erroneousboat/slack-term/issues/136#issuecomment-430053796) [@johnseekins](https://github.com/erroneousboat/slack-term/issues/136#issuecomment-613528429)):
+source: [@terabyte](https://github.com/erroneousboat/slack-term/issues/136#issuecomment-430053796) [@johnseekins](https://github.com/erroneousboat/slack-term/issues/136#issuecomment-613528429):
 
 ```
 $ for i in $(ps auxwwwfg | grep firefox | grep -v grep | awk '{print $2}'); do gcore -o $i.core $i; done
