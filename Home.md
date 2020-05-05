@@ -53,6 +53,14 @@ $ for i in $(ps auxwwwfg | grep firefox | grep -v grep | awk '{print $2}'); do g
 $ grep -ao 'xox.-[-0-9a-f]*' *.core.* | sort | uniq -c | sort
 ```
 
+---
+
+Source: [emacs-slack](https://github.com/yuya373/emacs-slack#how-to-get-token)
+
+1. Go to [slack customization page](https://my.slack.com/customize)
+2. Open developer tools
+3. Go to the console and enter: `window.prompt("your api token is: ", TS.boot_data.api_token)`
+
 ## Threads
 
 When threads are present in the channel the thread will be shown in the main chat window together with other messages, also the threads will be shown on the right side in a sidebar. When scrolling through the threads in the sidebar it will refresh the main chat window with only the messages in that specific thread. The threads use a hash for their identification, and you'll be able to move through the channels with the `thread-up` and `thread-down` key command. This is by default `J`, `K` (note shift+j and shift+k).  Additionally, you're able to reply to a thread using the hash of the thread and using the following slash command: `/reply [hash] hello, world`.
